@@ -56,3 +56,6 @@ models/comses/
 market_data/
 models/market_sim.nlogox
 validation/hillstrom/hillstrom.csv
+
+# Node dependencies
+node_modules/
