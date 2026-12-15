@@ -143,7 +143,7 @@ partner's (plan §10 Rung 4: one real case study beats all benchmarks).
   NetLogo window lighting up).
 - v3 stimulus: image ads via a vision model (Gemma-3-4B) — `stimulus.py`
   has the `visual_description` field ready; only the VLM call is missing.
-- Desktop app: wire `desktop-app/` (Tauri scaffold) to the server later.
+- Desktop app: build a Tauri GUI for the server later (not started in this repo).
 - Paper: validation suite + ablations → GABM methods paper (ESSA/JASSS or
   an LLM-agents workshop).
 

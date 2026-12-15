@@ -75,7 +75,6 @@ From the current repo (`src/netlogo_mcp/`):
 | Restricted mode / injection guards | `tools.py:184-248` | Safety rails when LLM output becomes NetLogo commands |
 | GUI mode + `watch_simulation` | `tools.py:514` | Live demo of the campaign spreading |
 | Ebola agent-typology spec (layered demographics, trust profiles, influence flags) | `docs/research/agent-types-spec.md` | **Template for the persona schema** — trust/influence design transfers directly |
-| Tauri + React desktop scaffold | `desktop-app/` | Future product GUI shell (Phase 6) |
 | `httpx`, `pandas`, `numpy` already deps | `pyproject.toml` | LLM HTTP calls + analytics without new heavy deps |
 
 **Critical constraints discovered in the codebase (these dictate the architecture):**
@@ -474,7 +473,7 @@ Timeline assumes part-time (evenings/weekends). Each phase ends with something r
 
 ### Phase 6 — Ship & extend (ongoing)
 - Polish: README with demo GIF, `uvx` install path, example gallery, blog post / Show HN / LobeHub listing update.
-- Desktop app: wire the existing Tauri scaffold (`desktop-app/`) to the server for a non-technical UI.
+- Desktop app: build a Tauri GUI for the server for a non-technical UI (not started in this repo).
 - Paper: GABM methods paper with the validation suite — natural fit for the Serge/UNU collaboration (the identical machinery powers information/trust interventions in the Ebola model: swap "ad" for "health message", "buy" for "comply"). Target venue class: Social Simulation Conference (ESSA), JASSS, or a NeurIPS/ICLR workshop on LLM agents.
 - v3 stimulus: image ads via Gemma-3-4B vision; landing-page URL ingestion.
 - Longitudinal campaigns (drip sequences, retargeting), competitor-message interference, non-English audiences (Qwen/Gemma are strong multilingual).
