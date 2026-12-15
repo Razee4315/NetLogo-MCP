@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://pypi.org/project/netlogo-mcp/"><img src="https://img.shields.io/pypi/v/netlogo-mcp.svg" alt="PyPI"></a>
-  <a href="https://pepy.tech/project/netlogo-mcp"><img src="https://static.pepy.tech/badge/netlogo-mcp" alt="PyPI downloads"></a>
+  <a href="https://pypistats.org/packages/netlogo-mcp"><img src="https://img.shields.io/pypi/dm/netlogo-mcp.svg" alt="PyPI downloads per month"></a>
   <a href="https://github.com/Razee4315/NetLogo-MCP/actions/workflows/ci.yml"><img src="https://github.com/Razee4315/NetLogo-MCP/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+"></a>
   <a href="https://github.com/astral-sh/ruff"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json" alt="Ruff"></a>
